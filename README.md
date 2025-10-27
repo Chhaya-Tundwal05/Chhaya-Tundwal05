@@ -10,7 +10,7 @@ I deploy **Large Language Models** and **Cloud Engineering** to solve real-world
 
 | Directive Category | Core Technologies | Key Impact |
 | :--- | :--- | :--- |
-| **Artificial Intelligence ($\small{\text{🤖}}$)** | LLMs, LangChain, Prompt Engineering, Hugging Face, GenAI | [cite_start]Built agentic AI modules for sales pipelines[cite: 21, 24]. [cite_start]Achieved 90.6 F1 score on grief stage prediction[cite: 92]. |
+| **Artificial Intelligence ($\small{\text{🤖}}$)** | LLMs, LangChain, Prompt Engineering, Hugging Face, GenAI | Built agentic AI modules for sales pipelines. Achieved 90.6 F1 score on grief stage prediction. |
 | **Data Engineering ($\small{\text{⚙️}}$)** | AWS (Lambda, DynamoDB, EKS, Step Function), Kafka, Python (Pandas), Terraform | [cite_start]Modernized workflows to AWS, **saving $10M+ annually**[cite: 33, 34]. [cite_start]Built Kafka event publisher for 100K+ account creation[cite: 35]. |
 | **Predictive Analytics ($\small{\text{📈}}$)** | Random Forest, Gradient Boost, K-Means Clustering, Spark MLlib, SQL | [cite_start]Achieved **94.8% accuracy** in bankruptcy prediction[cite: 76, 78]. [cite_start]Optimized Maybelline/Gap strategies using segmentation and modeling[cite: 67, 70, 124, 130]. |
 | **Full-Stack & DevOps ($\small{\text{🛠️}}$)** | React.js, AngularJS, FastAPI, PostgreSQL, Docker, GitHub Actions | [cite_start]Led migration of AngularJS to React.js[cite: 4, 5]. [cite_start]Developed FastAPI/React/PostgreSQL stack for AI Email Agent[cite: 58, 61]. |
